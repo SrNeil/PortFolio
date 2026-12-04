@@ -91,7 +91,8 @@
     "About": {
         "title": "Sobre Mí",
         "role": "Desarrollador de Software Fullstack",
-        "years": "{count} años",
+        "experienceYears": "3+ años en desarrollo",
+        "photoAlt": "Neil Michael, desarrollador full-stack, con traje azul marino y corbata azul claro",
         "location": "Maputo, Mozambique",
         "education": {
             "title": "Finalista en Ingeniería Informática y de Telecomunicaciones",
