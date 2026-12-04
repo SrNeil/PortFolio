@@ -43,7 +43,7 @@
                 "profile": "Soy Neil Michael, ingeniero de software Fullstack centrado en automatización, chatbots y desarrollo web y móvil.",
                 "specializations": "Especializado en automatización de procesos, chatbots inteligentes, sistemas de gestión empresarial e desarrollo web/móvil.",
                 "location": "Estoy basado en Maputo, Mozambique. Trabajo de forma remota con clientes locales e internacionales.",
-                "age": "Tengo {age} años y soy finalista de Ingeniería Informática y de Telecomunicaciones en el Instituto Superior Politécnico.",
+                "age": "Tengo {age} años y soy finalista de Ingeniería Informática y de Telecomunicaciones en la Universidade Politécnica — A Politécnica.",
                 "experience": "Experiencia en UCL (2018-2019), GreenPrint (2021-2022), Nidjula (2022) y VOLET (2022–2024). Desarrollador freelance desde 2024.",
                 "siga": "SIGA es un Sistema Integrado de Gestión Académica: gestión de alumnos, matrículas, notas, pagos, reportes y portales para docentes y estudiantes.",
                 "restaurant": "Sistema de automatización de restaurantes con gestión de pedidos, menú digital mediante código QR, panel de cocina (KDS) y control de stock en tiempo real.",
@@ -91,14 +91,15 @@
     "About": {
         "title": "Sobre Mí",
         "role": "Desarrollador de Software Fullstack",
-        "years": "{count} años",
+        "experienceYears": "3+ años en desarrollo",
+        "photoAlt": "Neil Michael, desarrollador full-stack, con traje azul marino y corbata azul claro",
         "location": "Maputo, Mozambique",
         "education": {
             "title": "Finalista en Ingeniería Informática y de Telecomunicaciones",
-            "institution": "Instituto Superior Politécnico"
+            "institution": "Universidade Politécnica — A Politécnica"
         },
         "description": {
-            "p1": "Soy un desarrollador de software apasionado por crear tecnología que eleva a las personas, mejora los procesos e impulsa los negocios a través de la automatización. Natural de Maputo, Mozambique, actualmente estoy finalizando la carrera de Ingeniería Informática y de Telecomunicaciones en el Instituto Superior Politécnico.",
+            "p1": "Soy un desarrollador de software apasionado por crear tecnología que eleva a las personas, mejora los procesos e impulsa los negocios a través de la automatización. Natural de Maputo, Mozambique, actualmente estoy finalizando la carrera de Ingeniería Informática y de Telecomunicaciones en la Universidade Politécnica — A Politécnica.",
             "p2": "Curioso por naturaleza, aprendo rápido y siempre estoy estudiando nuevas tecnologías para convertirme en un desarrollador fullstack completo. Tengo experiencia en desarrollo web, móvil, soporte técnico y soluciones empresariales. Mi trayectoria incluye la participación en proyectos innovadores, como empresas en el Sandbox del Banco de Mozambique, donde pude aplicar mis conocimientos en un entorno regulado y desafiante."
         },
         "cards": {

@@ -43,7 +43,7 @@
         "profile": "I am Neil Michael, a Fullstack software engineer focused on automation, chatbots, and web/mobile development.",
         "specializations": "Specialized in Process Automation, Intelligent Chatbots, Business Management Systems, and Web/Mobile Development.",
         "location": "I am based in Maputo, Mozambique. I work remotely with local and international clients.",
-        "age": "I am {age} years old and I am a finalist in Informatics and Telecommunications Engineering at the Higher Polytechnic Institute.",
+        "age": "I am {age} years old and I am a finalist in Informatics and Telecommunications Engineering at Universidade Politécnica — A Politécnica (Maputo).",
         "experience": "Experience at UCL (2018-2019), GreenPrint (2021-2022), Nidjula (2022), and VOLET (2022–2024). Freelance developer since 2024.",
         "siga": "SIGA is an Integrated Academic Management System: student management, enrollment, grades, payments, reports, and portals for teachers and students.",
         "restaurant": "Restaurant Automation System with order management, digital menu via QR Code, kitchen panel (KDS), and real-time inventory control.",
@@ -91,14 +91,15 @@
   "About": {
     "title": "About Me",
     "role": "Fullstack Software Developer",
-    "years": "{count} years",
+    "experienceYears": "3+ years in development",
+    "photoAlt": "Neil Michael, full-stack developer, in a navy suit and light blue tie",
     "location": "Maputo, Mozambique",
     "education": {
       "title": "Finalist in Computer and Telecommunications Engineering",
-      "institution": "Higher Polytechnic Institute"
+      "institution": "Universidade Politécnica — A Politécnica"
     },
     "description": {
-      "p1": "I am a software developer passionate about creating technology that elevates people, improves processes, and drives business through automation. Born in Maputo, Mozambique, I am currently finishing my degree in Computer and Telecommunications Engineering at the Higher Polytechnic Institute.",
+      "p1": "I am a software developer passionate about creating technology that elevates people, improves processes, and drives business through automation. Born in Maputo, Mozambique, I am currently finishing my degree in Computer and Telecommunications Engineering at Universidade Politécnica — A Politécnica (Maputo).",
       "p2": "Curious by nature, I learn quickly and am always studying new technologies to become a complete fullstack developer. I have experience with web and mobile development, technical support, and business solutions. My journey includes participation in innovative projects, such as companies in the Sandbox of the Bank of Mozambique, where I was able to apply my knowledge in a regulated and challenging environment."
     },
     "cards": {

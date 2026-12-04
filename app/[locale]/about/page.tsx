@@ -1,13 +1,10 @@
 import { Section } from "@/components/ui/section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Brain, Rocket, Target, MapPin, GraduationCap, Calendar, User } from "lucide-react";
+import { Brain, Rocket, Target, MapPin, GraduationCap, Briefcase } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 export default async function AboutPage() {
     const t = await getTranslations('About');
-    const currentYear = new Date().getFullYear();
-    const birthYear = 2003;
-    const age = currentYear - birthYear;
 
     return (
         <div className="flex flex-col min-h-[calc(100vh-4rem)]">
@@ -16,8 +13,19 @@ export default async function AboutPage() {
                 <div className="max-w-4xl mx-auto">
                     <div className="grid md:grid-cols-[auto_1fr] gap-8 items-center">
                         <div className="relative">
-                            <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl mx-auto bg-muted flex items-center justify-center">
-                                <User className="w-24 h-24 text-muted-foreground/50" />
+                            <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl mx-auto bg-muted">
+                                {/* Foto oficial em WebP 1x/2x (192 e 384 px, sem metadados) */}
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                    src="/neil-michael-192.webp"
+                                    srcSet="/neil-michael-192.webp 1x, /neil-michael-384.webp 2x"
+                                    alt={t('photoAlt')}
+                                    width={192}
+                                    height={192}
+                                    fetchPriority="high"
+                                    decoding="async"
+                                    className="w-full h-full object-cover"
+                                />
                             </div>
                         </div>
                         <div className="space-y-4 text-center md:text-left">
@@ -27,8 +35,8 @@ export default async function AboutPage() {
                             </p>
                             <div className="flex flex-wrap gap-4 justify-center md:justify-start text-muted-foreground">
                                 <div className="flex items-center gap-2">
-                                    <Calendar className="h-4 w-4" />
-                                    <span>{t('years', { count: age })}</span>
+                                    <Briefcase className="h-4 w-4" />
+                                    <span>{t('experienceYears')}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <MapPin className="h-4 w-4" />
